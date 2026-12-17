@@ -172,9 +172,16 @@
 ---
 # Simple: Borrowing a neighbors connection
 * Use a neighbors connection.  Easyish to do.  if a neighbors network is open, you can connect to that and use it.  You can potentially use "long range" techniques, such as those listed at: https://en.wikipedia.org/wiki/Long-range_Wi-Fi .
+* (Long range can simply be limited by curvature of the Earth).
 * There are legal caveats with that technique, it's generally not permitted / recommended.
-* 
+
+---
+# Non-physical internet connections
+* https://eric.seifert.casa/old_blog/archives/356/ # visual (non-pysical) qr code technique to obfuscate how you are connecting.
+* https://en.wikipedia.org/wiki/Li-Fi # see also
 
 ---
 # Todo: tor attacks ; https://calif.io/research/tortilla-with-onion
+
+
 
