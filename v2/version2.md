@@ -175,4 +175,6 @@
 * There are legal caveats with that technique, it's generally not permitted / recommended.
 * 
 
+---
+# Todo: tor attacks ; https://calif.io/research/tortilla-with-onion
 
