@@ -142,6 +142,12 @@
 * The current version is sort of frozen in place, but some of the techniques still work.  Additional techniques are being developed.  Look at the issues and pull requests to see ideas / issues with current evercookie library.
 
 ---
+# Lab 8
+* Open a chatgpt client like claude or similar.
+* Add the mcp server: https://mcp.location.zakz.info/mcp
+* Ask claud or similar to ask the mcp location service for a location, and see where it resolves too.
+
+---
 # External connections
 * It's possible to embed multiple connection types (http, ftp, smb, etc) through a web browser.  By using obscure protocols, they may "break out" of your protected web browser session.  
 * See https://preview.tinyurl.com/brcg6ca - a defcon 17 presentation called Attacking Tor by Gregory Fleischer that has additional details on how to escape from a web browser (including tor).  While dated (8 years old at the time of writing), it's a little dated at this point, however, the principles do not change.
